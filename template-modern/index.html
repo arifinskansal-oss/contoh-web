@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Template Modern Usaha Kuliner — Contoh</title>
+<meta name="description" content="Contoh template website modern usaha kuliner: menu, katalog, pesan WhatsApp, lokasi.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1c1714;background:#fbf7f1;line-height:1.55;padding-bottom:76px}
+.top{background:#1c1714;color:#f5d7a1;text-align:center;padding:8px 14px;font-size:13px}
+header{position:sticky;top:0;background:#fbf7f1;border-bottom:1px solid #eadfce;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:5}
+.logo{font-weight:900;font-size:17px;white-space:nowrap;line-height:1.15}
+.logo small{display:block;font-size:9px;letter-spacing:.18em;color:#9a7a52;font-weight:700;white-space:nowrap}
+.btn{display:inline-block;background:#1faa55;color:#fff;text-decoration:none;font-weight:800;padding:11px 17px;border-radius:999px;white-space:nowrap;text-align:center;border:0;font-size:15px;cursor:pointer}
+.btn.dark{background:#1c1714}.btn.gold{background:#d97706}
+nav{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;text-decoration:none;color:#5b4636;background:#fff;border:1px solid #eadfce;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+main{max-width:920px;margin:auto;padding:0 18px 40px}
+.hero{padding:30px 0 8px}
+.status{display:inline-flex;gap:7px;align-items:center;background:#e7f6ec;color:#137333;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:800}
+.status.closed{background:#fdecea;color:#a50e0e}.dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+h1{font-size:clamp(34px,8vw,56px);line-height:1.05;margin:14px 0;letter-spacing:-.02em}
+h1 em{color:#c2571b;font-style:normal}
+.lead{font-size:17px;color:#5b4636;max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.tasks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.tasks a{background:#1c1714;color:#fff;text-decoration:none;border-radius:16px;padding:18px;font-weight:900;font-size:18px}
+.tasks a span{display:block;font-size:13px;font-weight:600;color:#d8c7b4;margin-top:2px}
+h2{font-size:28px;margin:38px 0 6px;scroll-margin-top:76px;letter-spacing:-.01em}
+.muted{color:#6a5342;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #f0ddc8;border-radius:18px;padding:18px}
+.card h3{margin:0 0 4px}.card p{margin:0;color:#6a5342}
+.price{font-weight:900;color:#a34a12;margin:10px 0}
+.menu{list-style:none;padding:0;margin:12px 0}
+.menu li{background:#fff;border:1px solid #f0ddc8;border-radius:14px;padding:12px 14px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.menu b{color:#a34a12;white-space:nowrap}
+.qty{display:flex;align-items:center;gap:8px}.qty button{width:34px;height:34px;border-radius:50%;border:1px solid #eadfce;background:#fbf7f1;font-size:18px;font-weight:900;cursor:pointer}
+.total{background:#1c1714;color:#fff;border-radius:18px;padding:18px;margin-top:14px}
+.total .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.info{background:#1c1714;color:#fff3e4;border-radius:20px;padding:22px;margin-top:34px}.info a{color:#ffd9a8}
+.bottombar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #eadfce;padding:10px 14px;display:flex;gap:10px;z-index:6}
+.bottombar a{flex:1}
+footer{text-align:center;color:#8a715c;padding:22px 16px;font-size:13px}
+@media(max-width:520px){.cta .btn{flex:1}}
+</style></head><body>
+<div class="top">Contoh template modern usaha kuliner — nama, menu, dan harga contoh, diganti data usaha asli.</div>
+<header><div class="logo">NAMA USAHA<small>KULINER · SAMARINDA</small></div><a class="btn" href="https://wa.me/6281200000000">Chat WhatsApp</a></header>
+<nav><a href="#menu">Menu Unggulan</a><a href="#katalog">Katalog</a><a href="#lokasi">Lokasi</a><a href="#pesan">Pesan</a></nav>
+<main>
+<section class="hero">
+<span class="status" id="status"><span class="dot"></span><span id="statusText">Buka setiap hari 10.00–21.00 WITA</span></span>
+<h1>Menu andalan kota, <em>pesan semudah chat</em></h1>
+<p class="lead">Satu kalimat keunggulan usaha. Foto asli menu andalan besar di sini, jam buka jelas, tombol pesan paling menonjol.</p>
+<div class="cta"><a class="btn gold" href="#katalog">Lihat Katalog &amp; Harga</a><a class="btn dark" href="#lokasi">Petunjuk Arah</a></div>
+<div class="tasks">
+<a href="#menu">Menu<span>yang paling dicari</span></a>
+<a href="#katalog">Katalog<span>harga lengkap</span></a>
+<a href="#lokasi">Lokasi<span>cabang terdekat</span></a>
+<a href="#pesan">Pesan<span>langsung WhatsApp</span></a>
+</div>
+</section>
+<h2 id="menu">Menu unggulan</h2>
+<p class="muted">Tiga menu terbaik, foto asli, harga dari katalog resmi.</p>
+<div class="grid">
+<div class="card"><h3>Menu Andalan 1</h3><p>Keterangan singkat yang bikin lapar, satu-dua baris saja.</p><div class="price">Rp50.000</div><a class="btn" href="https://wa.me/6281200000000?text=Halo%2C%20saya%20mau%20pesan%20Menu%20Andalan%201">Pesan Menu Ini</a></div>
+<div class="card"><h3>Menu Andalan 2</h3><p>Sejak kapan dijual, kenapa orang balik lagi.</p><div class="price">Rp35.000</div><a class="btn" href="https://wa.me/6281200000000?text=Halo%2C%20saya%20mau%20pesan%20Menu%20Andalan%202">Pesan Menu Ini</a></div>
+<div class="card"><h3>Menu Andalan 3</h3><p>Paket keluarga atau oleh-oleh khas kota.</p><div class="price">Rp75.000</div><a class="btn" href="https://wa.me/6281200000000?text=Halo%2C%20saya%20mau%20pesan%20Menu%20Andalan%203">Pesan Menu Ini</a></div>
+</div>
+<h2 id="katalog">Katalog &amp; pesan</h2>
+<p class="muted">Pilih jumlahnya, total terhitung otomatis, pesanan terkirim ke WhatsApp sudah tertulis rapi.</p>
+<ul class="menu" id="catalog"></ul>
+<div class="total"><div class="row"><div><b>Total perkiraan</b><br><span id="totalText">Rp0</span></div><a class="btn" id="orderBtn" href="https://wa.me/6281200000000">Kirim Pesanan ke WhatsApp</a></div></div>
+<section class="info" id="lokasi">
+<h2 style="margin-top:0">Kunjungi kami</h2>
+<p>Alamat lengkap usaha, kota, kode pos.</p>
+<p>Buka setiap hari 10.00–21.00 WITA.<br>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a><br>Instagram: @namausaha</p>
+<p><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Samarinda">Buka di Google Maps</a></p>
+<h2 id="pesan">Reservasi &amp; rombongan</h2>
+<p>Untuk keluarga, rombongan, dan acara, reservasi dulu lewat WhatsApp.</p>
+<p><a class="btn" href="https://wa.me/6281200000000?text=Halo%2C%20saya%20mau%20reservasi">Reservasi via WhatsApp</a></p>
+</section>
+</main>
+<footer>Template contoh — diganti nama, foto, menu, harga, dan nomor usaha asli sebelum ditawarkan.</footer>
+<div class="bottombar"><a class="btn dark" href="#katalog">Lihat Katalog</a><a class="btn" href="https://wa.me/6281200000000">Pesan WhatsApp</a></div>
+<script>
+const WA='6281200000000';
+const items=[
+ {name:'Menu Andalan 1',price:50000,qty:0},
+ {name:'Menu Andalan 2',price:35000,qty:0},
+ {name:'Menu Andalan 3',price:75000,qty:0},
+ {name:'Minuman Segar',price:15000,qty:0},
+ {name:'Paket Keluarga',price:150000,qty:0}
+];
+const fmt=n=>'Rp'+n.toLocaleString('id-ID');
+function render(){
+ const ul=document.getElementById('catalog');ul.innerHTML='';
+ items.forEach((it,i)=>{
+  const li=document.createElement('li');
+  li.innerHTML='<span>'+it.name+'<br><b>'+fmt(it.price)+'</b></span><span class="qty"><button aria-label="Kurangi">−</button><b>'+it.qty+'</b><button aria-label="Tambah">+</button></span>';
+  const b=li.querySelectorAll('button');
+  b[0].onclick=()=>{it.qty=Math.max(0,it.qty-1);render()};
+  b[1].onclick=()=>{it.qty++;render()};
+  ul.appendChild(li);
+ });
+ const total=items.reduce((s,it)=>s+it.price*it.qty,0);
+ document.getElementById('totalText').textContent=fmt(total);
+ const lines=items.filter(it=>it.qty>0).map(it=>it.qty+'x '+it.name+' = '+fmt(it.price*it.qty));
+ const text=lines.length?'Halo, saya mau pesan:\n'+lines.join('\n')+'\nTotal perkiraan: '+fmt(total):'Halo, saya mau pesan';
+ document.getElementById('orderBtn').href='https://wa.me/'+WA+'?text='+encodeURIComponent(text);
+}
+render();
+(function(){
+ const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Makassar'}));
+ const h=now.getHours()+now.getMinutes()/60;
+ const open=h>=10&&h<21;
+ const st=document.getElementById('status');
+ document.getElementById('statusText').textContent=open?'Buka sekarang · tutup 21.00 WITA':'Tutup · buka 10.00–21.00 WITA';
+ if(!open)st.classList.add('closed');
+})();
+</script>
+</body></html>
